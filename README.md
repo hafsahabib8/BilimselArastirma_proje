@@ -44,6 +44,5 @@ jupyter nbconvert --to notebook --execute --inplace bilimsel-finalproje.ipynb
 ```
 *(Update `OUTPUT_DIR` in Cell 2 if running outside Kaggle; full 10-seed execution takes ~2h 40m on CPU.)*
 
-## 5. CRediT Author Statement
+## 5. Credit Author Statement
 * **Hafsa Habib:** Conceptualization, Methodology, Software, Validation, Formal Analysis, Visualization, Writing – Original Draft & Editing.
-* **Dr. Öğr. Üyesi Samet Kaya:** Supervision, Methodology Review (VEM25501 Instructor).
